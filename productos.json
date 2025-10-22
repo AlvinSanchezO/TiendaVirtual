@@ -1,0 +1,50 @@
+[
+  {
+    "tipo": "electronico",
+    "id": 101,
+    "nombre": "Smartphone X",
+    "precio": 800,
+    "marca": "TechBrand",
+    "modelo": "X-Pro"
+  },
+  {
+    "tipo": "ropa",
+    "id": 201,
+    "nombre": "Camiseta Algodón",
+    "precio": 25,
+    "talla": "M",
+    "material": "Algodón"
+  },
+  {
+    "tipo": "alimento",
+    "id": 301,
+    "nombre": "Manzanas Orgánicas",
+    "precio": 3.50,
+    "fechaCaducidad": "2025-07-25",
+    "esOrganico": true
+  },
+  {
+    "tipo": "electronico",
+    "id": 102,
+    "nombre": "Auriculares Bluetooth",
+    "precio": 99.99,
+    "marca": "AudioPro",
+    "modelo": "HP-200"
+  },
+  {
+    "tipo": "ropa",
+    "id": 202,
+    "nombre": "Jeans Slim Fit",
+    "precio": 59.99,
+    "talla": "L",
+    "material": "Mezclilla"
+  },
+  {
+    "tipo": "alimento",
+    "id": 302,
+    "nombre": "Pan Integral",
+    "precio": 4.20,
+    "fechaCaducidad": "2025-07-20",
+    "esOrganico": false
+  }
+]

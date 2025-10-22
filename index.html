@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Tienda Virtual</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Bienvenido a la Tienda Don Alfred</h1>
+        <div id="icono-carrito" title="Ver carrito">
+            <span>🛒</span>
+            <span id="carrito-contador">0</span>
+        </div>
+    </header>
+
+    <main>
+        <div id="filtros-container">
+            <button class="btn-filtro active" data-categoria="todos">Todos</button>
+            <button class="btn-filtro" data-categoria="Electrónicos">Electrónicos</button>
+            <button class="btn-filtro" data-categoria="Ropa">Ropa</button>
+            <button class="btn-filtro" data-categoria="Alimentos">Alimentos</button>
+        </div>
+
+        <div id="productos-container">
+            <p>Cargando productos...</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Tienda Don Alfred. Todos los derechos reservados.</p>
+    </footer>
+
+    <noscript>
+        <p style="text-align: center; color: red; border: 1px solid red; padding: 10px;">
+            <strong>Atención:</strong> Esta tienda requiere JavaScript para funcionar.
+        </p>
+    </noscript>
+
+    <script type="module" src="tiendaVirtual.js"></script>
+
+</body>
+</html>
